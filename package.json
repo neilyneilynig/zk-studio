@@ -1,0 +1,30 @@
+{
+  "name": "zk-studio",
+  "version": "1.0.0",
+  "description": "Interactive zero-knowledge proof studio",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "demo": "tsx src/demo.ts",
+    "test": "jest"
+  },
+  "keywords": [
+    "zero-knowledge",
+    "cryptography",
+    "zk-snark",
+    "schnorr",
+    "privacy"
+  ],
+  "author": "Neil",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/neilyneilynig/zk-studio"
+  }
+}
